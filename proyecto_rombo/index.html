@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo del Rombo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Cálculo de Área y Perímetro de un Rombo</h2>
+
+        <form action="calcular.php" method="POST">
+            <label for="diagonal_mayor">Ingrese el valor de la diagonal mayor:</label>
+            <input type="number" name="diagonal_mayor" id="diagonal_mayor" placeholder="Ej: 5" required step="0.01">
+            <label for="diagonal_menor">Ingrese el valor de la diagonal menor:</label>
+            <input type="number" name="diagonal_menor" id="diagonal_menor" placeholder="Ej: 5" required step="0.01">
+            <label for="lado">Ingrese el valor del lado:</label>
+            <input type="number" name="lado" id="lado" placeholder="Ej: 5" required step="0.01">
+            <button type="submit">Calcular</button>
+        </form>
+    </div>
+
+</body>
+</html>

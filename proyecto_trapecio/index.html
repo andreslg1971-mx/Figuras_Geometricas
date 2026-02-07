@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Trapecio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Cálculo de Área y Perímetro de un Trapecio</h2>
+
+        <form action="calcular.php" method="POST">
+            <label for="base_mayor">Ingrese el valor de la base mayor:</label>
+            <input type="number" name="base_mayor" id="base_mayor" placeholder="Ej: 5" required step="0.01">
+            <label for="base_menor">Ingrese el valor de la base menor:</label>
+            <input type="number" name="base_menor" id="base_menor" placeholder="Ej: 5" required step="0.01">
+            <label for="altura">Ingrese el valor de la altura:</label>
+            <input type="number" name="altura" id="altura" placeholder="Ej: 5" required step="0.01">
+            <label for="lado_izquierdo">Ingrese el valor del lado izquierdo:</label>
+            <input type="number" name="lado_izquierdo" id="lado_izquierdo" placeholder="Ej: 5" required step="0.01">
+            <label for="lado_derecho">Ingrese el valor del lado derecho:</label>
+            <input type="number" name="lado_derecho" id="lado_derecho" placeholder="Ej: 5" required step="0.01">
+            <button type="submit">Calcular</button>
+        </form>
+    </div>
+
+</body>
+</html>
